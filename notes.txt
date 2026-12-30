@@ -1,0 +1,3 @@
+Orders are priced in tenge.
+
+Each order has a unique code.
