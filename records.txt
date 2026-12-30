@@ -1,0 +1,4 @@
+Aruzhan;books;completed;4500;ORD-201
+Dias;electronics;pending;15000;ORD-202
+Mira;books;completed;3500;ORD-203
+Timur;clothing;shipped;9000;ORD-204
